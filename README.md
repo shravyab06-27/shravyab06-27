@@ -1,76 +1,45 @@
 # Hi, I'm Shravya B! 👋
 
-### Computer Science Engineering Student | Aspiring Software Developer | AI & Full-Stack Enthusiast
+### Computer Science Engineering Student | Aspiring Software Engineer | AI & Full-Stack Developer
 
-I'm a Computer Science Engineering student passionate about building practical technology solutions using software development, Artificial Intelligence, Machine Learning and embedded systems.
+I build software projects across web development, AI/ML, and embedded systems. I enjoy learning by building practical applications and solving real-world problems.
 
-I enjoy transforming ideas into working applications, exploring new technologies and solving real-world problems through coding.
+## 👩‍💻 About Me
+- 🎓 B.E. Computer Science Engineering student
+- 💡 Interested in Software Development, AI/ML, and Full-Stack Engineering
+- 🧠 Practising Data Structures, Algorithms, and problem solving
+- 🌱 Building projects and strengthening engineering fundamentals
+- 🎯 Open to software engineering internships and entry-level opportunities
 
-### 🚀 About Me
+## 🛠️ Skills
+- **Languages:** Python, Java, C, C++
+- **Web:** HTML, CSS, React
+- **Backend & Data:** FastAPI, MySQL
+- **AI / ML:** Basic machine learning, AI-assisted applications, simulated EEG workflows
+- **Tools:** Git, GitHub, Arduino, Unity, Power Query
 
-- 🎓 B.E. in Computer Science Engineering
-- 💻 Interested in Software Development, AI/ML and Full-Stack Development
-- 🧠 Practicing Data Structures and Algorithms
-- 🔧 Exploring Python, Java, React and embedded systems
-- 🌱 Continuously learning and building new projects
-- 🎯 Working towards software engineering internships and SDE opportunities
+## 🚀 Featured Projects
 
-### 🛠️ Technical Skills
+| Project | What it explores | Documentation |
+|---|---|---|
+| **NeuroMotion** | Software-only prosthetic-arm control concept using simulated EEG signals | [Read docs](./projects/neuromotion/README.md) |
+| **PharmaGuard** | Python / FastAPI project working with VCF genetic-variant data | [Read docs](./projects/pharmaguard/README.md) · [Repository](https://github.com/shravyab06-27/pharmaguard-ai) |
+| **EduHealth** | Combined healthcare-information and educational-learning platform | [Read docs](./projects/eduhealth/README.md) |
+| **AI-Based Arduino Robot** | Arduino robotics and embedded-systems project | [Read docs](./projects/arduino-robot/README.md) |
+| **AR 3D Dragon Game** | Unity + AR Foundation augmented-reality game | [Read docs](./projects/ar-dragon-game/README.md) |
+| **Agriculture Web App** | Agriculture-domain web application | [Read docs](./projects/agriculture-web-app/README.md) |
+| **Logic Looper** | React/Vite daily logic-puzzle game | [Read docs](./projects/logic-looper/README.md) |
 
-**Programming:** Python, Java, C, C++
+> **Project transparency:** Some entries document projects reported as completed; others are being recovered or reconstructed. Documentation does not imply that source code, deployment, or every described feature has been independently verified. Current NeuroMotion demo scope uses simulated EEG only, not physical EEG hardware.
 
-**Web Development:** HTML, CSS, React
+## 📚 Currently Improving
+- Data Structures & Algorithms
+- Full-stack application development
+- Machine Learning and Generative AI
+- Software engineering practices, testing, and deployment
 
-**Backend & Database:** FastAPI, MySQL
+## 🤝 Connect
+- [LinkedIn](https://linkedin.com/in/shravya-b-945a54281)
+- [GitHub](https://github.com/shravyab06-27)
 
-**AI & Machine Learning:** Basic ML, AI-based applications, EEG signal simulation
-
-**Tools & Platforms:** Git, GitHub, Arduino, Unity, Power Query
-
-### 💡 Featured Projects
-
-| Project | Description |
-|---|---|
-| EduHealth | Integrated healthcare information and educational platform |
-| PharmaGuard | Pharmaceutical and genetic variant analysis application |
-| NeuroMotion | AI-driven prosthetic arm concept using simulated EEG signals |
-| AI-Based Arduino Robot | Robotics and embedded systems project |
-| Agriculture Web Application | Web-based agricultural support application |
-| AR Dragon Game | Interactive 3D augmented reality game using Unity |
-| Logic Looper | Interactive daily logic puzzle application |
-
-*Project documentation and source-code reconstruction are being organized for public access.*
-
-### 📚 Currently Working On
-
-- Strengthening Data Structures and Algorithms.
-- Building full-stack applications.
-- Exploring Generative AI and Machine Learning.
-- Improving software engineering and problem-solving skills.
-- Developing a professional project portfolio.
-
-### 🤝 Connect With Me
-
-- **LinkedIn:** https://linkedin.com/in/shravya-b-945a54281
-- **GitHub:** https://github.com/shravyab06-27
-
----
-
-⭐ Thanks for visiting my GitHub profile!
-
-*Always learning. Always building. Always improving.*
-
-<!--
-**shravyab06-27/shravyab06-27** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+⭐ Thanks for visiting!
