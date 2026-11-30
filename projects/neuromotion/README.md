@@ -3,11 +3,16 @@
 **Project name:** NeuroGrip-50  
 **Project description:** EEG-controlled 3D prosthetic arm with 50 gestures, webcam, voice, and task simulation.
 
+## Live Demo
+[Open the NeuroGrip-50 web demo](https://tranquil-chimera-3d5285.netlify.app/)
+
+The demo URL was supplied and confirmed by the project owner. Automated page retrieval was unavailable during this update, so the live interface and individual features have not been independently inspected here.
+
 ## Overview
-NeuroGrip-50 is the actual project name and scope identified from the project shortcut provided by the developer. It is intended as an interactive prosthetic-arm control experience with gesture options, webcam interaction, voice features, and task simulation.
+NeuroGrip-50 is an interactive prosthetic-arm control project intended to bring together gesture options, webcam interaction, voice features, and task simulation.
 
 ## Important implementation note
-The uploaded `.lnk` file is a Windows shortcut, not the application's source folder or a ZIP archive. It contains a project description but does not expose the complete code, assets, dependencies, or runtime configuration. The details below therefore describe the project brief and must be checked against the actual application before being presented as verified working features.
+The uploaded `.lnk` file is a Windows shortcut, not the application's source folder or a ZIP archive. It contains a project description but does not expose the complete code, assets, dependencies, or runtime configuration. The details below therefore describe the project brief and should be checked against the actual application before being presented as verified working features.
 
 ## Existing related source repositories
 - [NeuroArm](https://github.com/shravyab06-27/NeuroArm) — React Native / Expo prototype with simulated EEG signal flow, gesture controls, prosthetic-arm animation, and AI-insights UI.
