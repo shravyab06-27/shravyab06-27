@@ -22,9 +22,9 @@ I build software projects across web development, AI/ML, and embedded systems. I
 
 | Project | What it explores | Documentation |
 |---|---|---|
-| **NeuroMotion** | Software-only prosthetic-arm control concept using simulated EEG signals | [Read docs](./projects/neuromotion/README.md) |
+| **NeuroMotion** | Simulated EEG prosthetic-arm control concept with web and Expo prototypes | [Docs](./projects/neuromotion/README.md) · [Web dashboard](https://github.com/shravyab06-27/NeuroControl) · [Mobile prototype](https://github.com/shravyab06-27/NeuroArm) |
 | **PharmaGuard** | Python / FastAPI project working with VCF genetic-variant data | [Read docs](./projects/pharmaguard/README.md) · [Repository](https://github.com/shravyab06-27/pharmaguard-ai) |
-| **EduHealth** | Combined healthcare-information and educational-learning platform | [Read docs](./projects/eduhealth/README.md) |
+| **EduHealth** | Combined healthcare-information, education, and accessibility platform | [Docs](./projects/eduhealth/README.md) · [Repository](https://github.com/shravyab06-27/app-7ud51k37o4jl) |
 | **AI-Based Arduino Robot** | Arduino robotics and embedded-systems project | [Read docs](./projects/arduino-robot/README.md) |
 | **AR 3D Dragon Game** | Unity + AR Foundation augmented-reality game | [Read docs](./projects/ar-dragon-game/README.md) |
 | **Agriculture Web App** | Agriculture-domain web application | [Read docs](./projects/agriculture-web-app/README.md) |
