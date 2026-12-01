@@ -36,4 +36,3 @@ To make this project independently reviewable, add:
 6. A short note listing any modifications made beyond the tutorial.
 
 **Security note:** Never commit Gemini/OpenAI/API credentials, Wi-Fi passwords, or other secrets. Use environment variables or a local untracked configuration file.
-
