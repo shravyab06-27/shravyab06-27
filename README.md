@@ -26,11 +26,11 @@ I build software projects across web development, AI/ML, and embedded systems. I
 | **PharmaGuard** | Python / FastAPI project working with VCF genetic-variant data | [Read docs](./projects/pharmaguard/README.md) · [Repository](https://github.com/shravyab06-27/pharmaguard-ai) |
 | **EduHealth** | Combined healthcare-information, education, and accessibility platform | [Docs](./projects/eduhealth/README.md) · [Repository](https://github.com/shravyab06-27/app-7ud51k37o4jl) |
 | **AI-Based Arduino Robot** | Arduino robotics and embedded-systems project | [Read docs](./projects/arduino-robot/README.md) |
-| **AR 3D Dragon Game** | Unity + AR Foundation augmented-reality game | [Read docs](./projects/ar-dragon-game/README.md) |
+| **AR 3D Dragon Game** | Tutorial-based Unity + AR Foundation augmented-reality learning project | [Read docs](./projects/ar-dragon-game/README.md) · [Original tutorial](https://youtu.be/GfS72wqKQ_g?si=lukOO3Kw3hKLDQOR) |
 | **Agriculture Web App** | Agriculture-domain web application | [Read docs](./projects/agriculture-web-app/README.md) |
 | **Logic Looper** | React/Vite daily logic-puzzle game | [Read docs](./projects/logic-looper/README.md) |
 
-> **Project transparency:** Some entries document projects reported as completed; others are being recovered or reconstructed. Documentation does not imply that source code, deployment, or every described feature has been independently verified. Current NeuroMotion demo scope uses simulated EEG only, not physical EEG hardware.
+> **Project transparency:** Some entries document projects reported as completed; others are being recovered or reconstructed. Documentation does not imply that source code, deployment, or every described feature has been independently verified. The AR Dragon Game follows the linked tutorial's code and development process; it is presented as a tutorial-based learning project, not as wholly original code. The current NeuroMotion demo scope uses simulated EEG only, not physical EEG hardware.
 
 ## 📚 Currently Improving
 - Data Structures & Algorithms
