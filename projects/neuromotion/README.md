@@ -1,40 +1,41 @@
-# NeuroGrip-50 — EEG-Driven Prosthetic Arm
+# NeuroGrip-50 — Simulated EEG Prosthetic-Arm Prototype
 
-**Project name:** NeuroGrip-50  
-**Project description:** EEG-controlled 3D prosthetic arm with 50 gestures, webcam, voice, and task simulation.
-
-## Live Demo
-[Open the NeuroGrip-50 web demo](https://tranquil-chimera-3d5285.netlify.app/)
-
-The demo URL was supplied and confirmed by the project owner. Automated page retrieval was unavailable during this update, so the live interface and individual features have not been independently inspected here.
+**Project type:** Software prototype / academic project  
+**Live demo:** [Open NeuroGrip-50](https://tranquil-chimera-3d5285.netlify.app/)  
+**Current signal scope:** Simulated EEG-like input; no physical EEG headset integration is claimed.
 
 ## Overview
-NeuroGrip-50 is an interactive prosthetic-arm control project intended to bring together gesture options, webcam interaction, voice features, and task simulation.
+NeuroGrip-50 explores how brain-signal-inspired input could be translated into commands for a virtual prosthetic arm. The project aims to make assistive-technology concepts easier to demonstrate through an accessible software prototype.
 
-## Important implementation note
-The uploaded `.lnk` file is a Windows shortcut, not the application's source folder or a ZIP archive. It contains a project description but does not expose the complete code, assets, dependencies, or runtime configuration. The details below therefore describe the project brief and should be checked against the actual application before being presented as verified working features.
+The current demo is a simulation, not a clinically validated brain-computer interface. It should not be represented as reading a person's actual brain activity or controlling a real prosthesis.
 
-## Existing related source repositories
-- [NeuroArm](https://github.com/shravyab06-27/NeuroArm) — React Native / Expo prototype with simulated EEG signal flow, gesture controls, prosthetic-arm animation, and AI-insights UI.
-- [NeuroControl](https://github.com/shravyab06-27/NeuroControl) — React / TypeScript dashboard with EEG simulation, gesture controls, analytics, calibration, session history, and prosthetic-arm visualization.
+## Project goals
+- Explore an EEG-inspired interaction workflow.
+- Visualize a virtual prosthetic arm and gesture-driven actions.
+- Develop a target library of up to 50 gesture concepts.
+- Explore webcam-based and voice-based interaction as complementary control methods.
+- Demonstrate task scenarios in a software environment.
 
-These are related codebases; they should not be assumed to be the complete NeuroGrip-50 application until the actual project files are inspected.
+The 50-gesture count, webcam workflows, voice workflows, and individual task scenarios are project goals until each is verified in the current live build and source code.
 
-## Current known scope
-- EEG-driven prosthetic-arm interaction concept
-- 3D prosthetic-arm visualization
-- 50 gesture target
-- Webcam-related interaction
-- Voice interaction
-- Task simulation
+## Related code repositories
+- [NeuroControl](https://github.com/shravyab06-27/NeuroControl) — React / TypeScript web dashboard prototype with simulated EEG workflows, gesture controls, visualizations, and session-oriented UI.
+- [NeuroArm](https://github.com/shravyab06-27/NeuroArm) — React Native / Expo mobile prototype with simulated signal flow, gesture controls, and prosthetic-arm animation.
 
-## Next verification steps
-1. Inspect the actual project source and identify its framework and entry point.
-2. Verify all 50 gestures and their control mappings.
-3. Verify webcam and voice permissions, workflows, and fallback behavior.
-4. Document the task-simulation scenarios.
-5. Add screenshots or a demo video and reproducible setup instructions.
-6. Run the project and tests before describing it as fully working.
+These are related prototypes. They should not be treated as proof of physical EEG acquisition, validated machine-learning accuracy, or hardware control.
 
-## Safety and limitations
-This is a software project and should not be described as a clinically validated brain-computer interface or medical device unless appropriate validation exists. Do not connect it to a real prosthesis or use it for medical decisions without proper engineering and safety review.
+## Development and verification
+The live demo URL was supplied by the project owner. The full source and build configuration for that exact deployment have not yet been independently matched to the related repositories.
+
+Before claiming a feature as implemented, verify it in the deployed application and corresponding source. Useful evidence to add:
+1. Screenshots of the main dashboard and arm visualization.
+2. A short demo showing the simulated input-to-gesture workflow.
+3. A verified list of gesture names and mappings.
+4. Webcam and voice interaction tests, if included in the build.
+5. Reproducible setup instructions and automated test/build results.
+
+## Limitations and responsible-use note
+- Current project scope is software simulation; no physical EEG hardware integration is established.
+- No clinical validation or medical-device certification is claimed.
+- No real prosthetic hardware or motor-control deployment is claimed.
+- Do not use the prototype for medical decisions or connect it to a real assistive device without appropriate engineering, safety testing, and expert review.
