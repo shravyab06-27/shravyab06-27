@@ -3,29 +3,41 @@
 **Project type:** Guided learning / tutorial-based implementation  
 **Platform:** Unity  
 **AR framework:** AR Foundation  
-**Status:** Developed by following the reference tutorial; source project files and a runnable build still need to be added before the implementation can be independently reviewed.
+**Status:** Developed by following the reference tutorial; the student's Unity project folder, build, and screenshots still need to be added before this repository can independently demonstrate the implementation.
 
 ## Overview
 
-An augmented-reality experience that places a 3D dragon into an AR scene. The project was developed by following the code and development workflow in the tutorial linked below. This repository documents the learning project and does not claim the tutorial's implementation as wholly original work.
+An augmented-reality experience that places and animates a 3D dragon in an AR scene. The project was developed by following the code and development workflow in the tutorial below. This repository documents the learning project and does not claim the tutorial's implementation as wholly original work.
 
 ## Reference tutorial
 
 - [Let's Make an AR App in 15 MINUTES!! (Beginner Friendly)](https://youtu.be/GfS72wqKQ_g?si=lukOO3Kw3hKLDQOR) — Immersive Insiders
 
+## Tutorial chapter guide
+
+| Topic | Approx. timestamp |
+|---|---:|
+| Unity installation and project setup | 00:17–04:08 |
+| Scene setup | 04:08 |
+| Dragon animation | 09:50 |
+| Dragon controller | 11:09 |
+| Build and test | 16:04–16:47 |
+
 ## Technologies and implementation areas
 
 - Unity
 - AR Foundation
-- Image tracking
-- 3D dragon prefab
-- Dragon controller
-- On-screen joystick controls
+- AR scene and image tracking workflow
+- 3D dragon asset / prefab
+- Dragon controller and animation
+- On-screen joystick controls (as described for the student's project; verify against source before treating as a tutorial feature)
 
-These implementation areas are documented from the project description. They should be checked against the recovered Unity source before making more detailed technical claims.
+## Attribution and assets
 
-## Attribution and project evidence
+The linked tutorial is the source reference for the code and development process. The video description also points to a Unity package, an image, and Unity assets. Obtain those resources from the creator's original video description and review their licences/usage terms before including them in a public repository.
 
-The tutorial is the source reference for the code and development process. Any future modifications or independently added features should be identified separately from the tutorial-based implementation.
+Any independently added features, such as custom dragon controls or changes to tracked-image behaviour, should be identified separately from tutorial-based work.
 
-To make the project reproducible, add the Unity project source (excluding generated build folders), Unity version, required packages, asset credits/licences, setup steps, and screenshots or a short demo video. Do not describe the project as independently created from scratch.
+## To make this project reproducible
+
+Add the student's own Unity project source (excluding generated build folders), Unity version, AR Foundation package version, target device requirements, asset credits/licences, setup steps, and screenshots or a short demo video. Do not describe the project as independently created from scratch.
