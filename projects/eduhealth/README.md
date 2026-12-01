@@ -1,50 +1,51 @@
-# EduHealth — Healthcare & Learning Platform
+# EduHealth — Healthcare, Education & Accessibility Platform
 
-**Status:** Completed project (as reported by the developer)  
-**Development approach:** AI-assisted development using OnSpace AI
+**Status:** Project reported completed by the developer; source code is available in the private application repository.  
+**Development approach:** AI-assisted development using OnSpace AI.
 
 ## Overview
 
-EduHealth brings healthcare information and educational courses together in one platform. It includes login and registration-related flows and is designed to give users one place to explore healthcare information and learning resources.
+EduHealth is a single web platform concept bringing healthcare information, educational resources, and accessibility-focused content together. The current source presents these areas as informational pages and solution showcases.
 
-## Features described for the project
+## Features verified in the source
 
-- User login and registration
-- Healthcare information and resources
-- Educational courses and learning content
-- A unified healthcare-and-education experience
+- Home page introducing the platform and its three focus areas.
+- Solutions page with healthcare, education, and accessibility content.
+- Case Studies, Services, Resources, About, and Contact pages.
+- Responsive, component-based interface using React and Tailwind CSS.
+- Contact form with client-side input validation and a local success toast.
 
-The exact production behavior of authentication and any live data integrations should be checked before describing them as deployed services.
+**Important implementation note:** The current Contact form handler logs submitted data to the browser console and displays a toast; it does not send the message to a backend or email service. Contact details shown in the UI should be replaced with verified project-owner contact information before public deployment.
 
 ## Technology verified in the source repository
 
-The available application source includes:
 - React 18
 - TypeScript
 - Vite
 - Tailwind CSS
+- React Router
 - Supabase JavaScript client dependency
 
-The presence of a Supabase client dependency does not by itself prove that a live Supabase backend is configured or active. Backend configuration and authentication behavior should be verified before making stronger claims.
+A Supabase client dependency is present, but the inspected application routes and pages do not establish a configured live database or authentication workflow. Do not claim working login/registration or production backend integration without testing the relevant implementation and configuration.
 
 ## Run locally
 
-From the source repository, install dependencies and start the Vite development server:
+From the application source repository:
 
 ```bash
 npm install
 npm run dev
 ```
 
-Check the repository's `package.json` and local environment configuration for the exact scripts and any required backend variables. Never commit API keys, access tokens, or real patient information.
+Check the repository's `package.json` for scripts and configure any required environment variables locally. Never commit API keys, access tokens, or real patient information.
 
 ## Source and evidence
 
-- **Source repository:** [EduHealth application repository](https://github.com/shravyab06-27/app-7ud51k37o4jl) (currently private; public visitors may not be able to access it)
-- **Development platform:** [OnSpace AI](https://www.onspace.ai/)
+- **Application source:** [EduHealth application repository](https://github.com/shravyab06-27/app-7ud51k37o4jl) (currently private; public visitors may not be able to access it).
+- **Development platform:** [OnSpace AI](https://www.onspace.ai/).
 
-The source repository contains application code, but this portfolio documentation folder does not yet contain verified screenshots of the running application. Add screenshots from the actual running build and a public demo link after checking them.
+The documentation repository does not yet contain verified screenshots of the running application. Add screenshots captured from the actual build and a public demo link after checking them.
 
-## Responsible-use note
+## Scope and responsible use
 
-This is an educational information platform, not a substitute for professional medical advice, diagnosis, or treatment. Do not upload identifiable patient data to a public repository.
+The healthcare, education, and accessibility solution descriptions are informational showcase content. They should not be represented as deployed diagnostic AI, clinical services, or validated accessibility tools. This is an educational information platform, not a substitute for professional medical advice, diagnosis, or treatment.
