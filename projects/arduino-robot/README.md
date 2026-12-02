@@ -1,7 +1,23 @@
 # AI Talking Robot — Arduino + Python
 
+<p align="left">
+  <img src="https://img.shields.io/badge/Project-Portfolio%20Case%20Study-2563EB?style=flat-square" alt="Portfolio case study" />
+  <img src="https://img.shields.io/badge/Attribution-Documented-2EA44F?style=flat-square" alt="Attribution documented" />
+</p>
+
+
 **Project type:** Tutorial-guided robotics implementation  
 **Status:** Completed project (as reported by the developer). The tutorial and its companion course files are linked below; this portfolio repository does not yet contain the student's own Python script, Arduino sketch, wiring photos, or build evidence.
+
+## Project snapshot
+
+| Item | Details |
+|---|---|
+| Project area | Robotics and conversational interaction |
+| Learning reference | Murtaza's Workshop AI Robot tutorial |
+| Concepts | Python-to-Arduino serial control, servo gestures, speech workflow |
+| Original source | [Tutorial and course files](https://www.computervision.zone/courses/build-your-ai-robot-basic/) |
+| Portfolio evidence | Student's own source files and build photos still to be added |
 
 ## Overview
 
