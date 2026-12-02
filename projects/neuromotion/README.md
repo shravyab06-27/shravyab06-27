@@ -1,8 +1,24 @@
 # NeuroGrip-50 — Simulated EEG Prosthetic-Arm Prototype
 
+<p align="left">
+  <img src="https://img.shields.io/badge/Project-Portfolio%20Case%20Study-2563EB?style=flat-square" alt="Portfolio case study" />
+  <img src="https://img.shields.io/badge/Documentation-Available-2EA44F?style=flat-square" alt="Documentation available" />
+</p>
+
+
 **Project type:** Software prototype / academic project  
 **Live demo:** [Open NeuroGrip-50](https://tranquil-chimera-3d5285.netlify.app/)  
 **Current signal scope:** Simulated EEG-like input; no physical EEG headset integration is claimed.
+
+## Project snapshot
+
+| Item | Details |
+|---|---|
+| Problem area | Accessible assistive-technology prototyping |
+| Approach | Translate simulated EEG-like commands into virtual arm interactions |
+| Current input | Simulated signals; no physical EEG headset |
+| Demo | [Open live prototype](https://tranquil-chimera-3d5285.netlify.app/) |
+| Source | [NeuroControl](https://github.com/shravyab06-27/NeuroControl) · [NeuroArm](https://github.com/shravyab06-27/NeuroArm) (private) |
 
 ## Overview
 
