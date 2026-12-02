@@ -1,52 +1,125 @@
-# Hi, I'm Shravya B! 👋
+<div align="center">
 
-### Computer Science Engineering Student | Aspiring Software Engineer | AI & Full-Stack Developer
+# Hi, I'm Shravya B 👋
 
-I build software projects across web development, AI/ML, and embedded systems. I enjoy learning by building practical applications and solving real-world problems.
+### Computer Science Engineering Student · Software Development · AI & Full-Stack
 
-## 👩‍💻 About Me
-- 🎓 B.E. Computer Science Engineering student
-- 💡 Interested in Software Development, AI/ML, and Full-Stack Engineering
-- 🧠 Practising Data Structures, Algorithms, and problem solving
-- 🌱 Building projects and strengthening engineering fundamentals
-- 🎯 Open to software engineering internships and entry-level opportunities
+I enjoy turning ideas into practical software through web development, AI-assisted applications, and hands-on technology projects.
 
-## 🛠️ Skills
-- **Languages:** Python, Java, C, C++
-- **Web:** HTML, CSS, React
-- **Backend & Data:** FastAPI, MySQL
-- **AI / ML:** Basic machine learning, AI-assisted applications, simulated EEG workflows
-- **Tools:** Git, GitHub, Arduino, Unity, Power Query
+<p>
+  <a href="https://linkedin.com/in/shravya-b-945a54281"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/shravyab06-27"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://tranquil-chimera-3d5285.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-6C63FF?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" /></a>
+</p>
+
+</div>
+
+---
+
+## 👩‍💻 About
+
+- 🎓 B.E. Computer Science Engineering student at Jnanavikas Institute of Technology.
+- 💻 Interested in software engineering, full-stack development, AI/ML, and accessible technology.
+- 🧩 Building practical projects while strengthening data structures, algorithms, and software engineering fundamentals.
+- 🌱 Currently improving my skills in application development, testing, and deployment.
+- 🤝 Open to internship opportunities and collaborative learning.
+
+## 🧰 Technical Skills
+
+| Area | Technologies |
+|---|---|
+| Programming | Python · Java · C · C++ |
+| Web development | HTML · CSS · JavaScript · React · TypeScript |
+| Backend & data | FastAPI · MySQL · Supabase |
+| AI / ML | Basic machine learning · AI-assisted application workflows |
+| Tools & platforms | Git · GitHub · Arduino · Unity · Vite · Power Query |
 
 ## 🚀 Featured Projects
 
-<div align="center">
-  <a href="./projects/neuromotion/README.md"><img src="https://img.shields.io/badge/NeuroGrip--50-Explore%20Project-6C63FF?style=for-the-badge&logo=github&logoColor=white" alt="NeuroGrip-50 project" /></a>
-  <a href="./projects/pharmaguard/README.md"><img src="https://img.shields.io/badge/PharmaGuard-Explore%20Project-0A9396?style=for-the-badge&logo=github&logoColor=white" alt="PharmaGuard project" /></a>
-  <a href="./projects/eduhealth/README.md"><img src="https://img.shields.io/badge/EduHealth-Explore%20Project-457B9D?style=for-the-badge&logo=github&logoColor=white" alt="EduHealth project" /></a>
-</div>
+These are selected projects from my learning and development journey. Each project page explains its purpose, implementation scope, source availability, and current limitations.
 
-| Project | Highlights | Technologies / focus | Project page |
-|---|---|---|---|
-| 🧠 **NeuroGrip-50** | Interactive prosthetic-arm software prototype; current demo uses simulated EEG input | React · TypeScript · MediaPipe · Three.js | [Explore →](./projects/neuromotion/README.md) · [Live demo](https://tranquil-chimera-3d5285.netlify.app/) |
-| 🧬 **PharmaGuard** | Educational VCF parsing and pharmacogenomics exploration; source is maintained separately in a private repository | React · TypeScript · VCF · Supabase | [Explore →](./projects/pharmaguard/README.md) |
-| 🩺 **EduHealth** | Combined healthcare-information and education platform, developed with OnSpace AI assistance | React · TypeScript · Vite · Supabase | [Explore →](./projects/eduhealth/README.md) |
-| 🤖 **AI-Based Arduino Robot** | Tutorial-guided talking-robot learning build with speech interaction and servo-driven gestures | Python · Arduino · Servo · Speech | [Explore →](./projects/arduino-robot/README.md) · [Tutorial](https://youtu.be/x0oUZ4HS7lg?si=Pil_CsW5gRa2hHdz) |
-| 🐉 **AR 3D Dragon Game** | Tutorial-based augmented-reality learning project with image tracking and a 3D dragon prefab | Unity · AR Foundation · C# | [Explore →](./projects/ar-dragon-game/README.md) · [Tutorial](https://youtu.be/GfS72wqKQ_g?si=lukOO3Kw3hKLDQOR) |
-| 🌾 **AgroCulture** | Tutorial-guided agriculture and farm-management web application | PHP · MySQL · HTML · CSS · JavaScript | [Explore →](./projects/agriculture-web-app/README.md) · [Tutorial](https://youtu.be/MK5R0yxUa-c?si=LKHQyTPm1SLdUbyH) |
-| 🧩 **Logic Looper** | Daily logic-puzzle game concept; source and live functionality still being verified | React · Vite · TypeScript | [Explore →](./projects/logic-looper/README.md) |
+### 🧠 NeuroGrip-50 — Assistive Technology Prototype
+A software prototype exploring how simulated EEG-like signals could map to virtual prosthetic-arm interactions.
 
+**Focus:** React · TypeScript · gesture interaction · simulated signals
 
-> **Project transparency:** This profile distinguishes documented project work from source code that is publicly available. The public PharmaGuard repository currently contains documentation only. The NeuroGrip-50 demo uses simulated EEG, not physical EEG hardware; its related source repositories are private. The AI-Based Arduino Robot, AR Dragon Game, and AgroCulture entries credit their linked tutorials and are presented as tutorial-guided implementations, not wholly original code. For projects whose source is not yet in a public repository, the linked README is project documentation rather than a runnable source release.
+- [Project case study](./projects/neuromotion/README.md)
+- [Live demo](https://tranquil-chimera-3d5285.netlify.app/)
+- Related source: [NeuroControl](https://github.com/shravyab06-27/NeuroControl) · [NeuroArm](https://github.com/shravyab06-27/NeuroArm) *(currently private)*
 
-## 📚 Currently Improving
+> Current demo uses simulated input. It is not a physical EEG interface or clinically validated prosthesis.
+
+### 🧬 PharmaGuard — Pharmacogenomics Learning Prototype
+A web application prototype for exploring supported gene annotations from VCF files and displaying an AI-generated educational summary.
+
+**Focus:** React · TypeScript · VCF parsing · Supabase Edge Functions
+
+- [Project case study](./projects/pharmaguard/README.md)
+- [Public documentation repository](https://github.com/shravyab06-27/pharmaguard-ai)
+- [Application source repository](https://github.com/shravyab06-27/onspace-9bfqqv-13769) *(currently private)*
+
+> Educational prototype only; not a clinical decision-support tool.
+
+### 🩺 EduHealth — Healthcare & Education Platform
+A single-platform concept bringing healthcare information and learning resources together, developed with AI-assisted workflows using OnSpace AI.
+
+**Focus:** React · TypeScript · Vite · Tailwind CSS
+
+- [Project case study](./projects/eduhealth/README.md)
+- [Application source repository](https://github.com/shravyab06-27/app-7ud51k37o4jl) *(currently private)*
+
+### 🤖 AI-Based Arduino Talking Robot
+A tutorial-guided robotics learning project exploring Python-to-Arduino communication, servo movement, and speech interaction.
+
+**Focus:** Python · Arduino · servo motors · serial communication
+
+- [Project case study](./projects/arduino-robot/README.md)
+- [Original tutorial](https://youtu.be/x0oUZ4HS7lg?si=Pil_CsW5gRa2hHdz)
+
+### 🐉 AR 3D Dragon Game
+A tutorial-based augmented-reality learning project exploring a 3D dragon experience with Unity and AR Foundation.
+
+**Focus:** Unity · AR Foundation · C#
+
+- [Project case study](./projects/ar-dragon-game/README.md)
+- [Original tutorial](https://youtu.be/GfS72wqKQ_g?si=lukOO3Kw3hKLDQOR)
+
+### 🌾 AgroCulture — Agriculture Farm Management
+A tutorial-guided web development project based on an agriculture and farm-management application.
+
+**Focus:** PHP · MySQL · HTML · CSS · JavaScript
+
+- [Project case study](./projects/agriculture-web-app/README.md)
+- [Original tutorial](https://youtu.be/MK5R0yxUa-c?si=LKHQyTPm1SLdUbyH)
+
+### 🧩 Logic Looper — Daily Logic Puzzle
+A React/Vite puzzle-game project focused on short daily problem-solving sessions.
+
+**Focus:** React · Vite · TypeScript
+
+- [Project case study](./projects/logic-looper/README.md)
+
+## 📌 More about my work
+
+I also have additional repositories covering machine learning, web applications, and software experiments. I am reviewing these individually before featuring them, so that each public project has a clear description, accurate technology list, setup steps, and appropriate source attribution.
+
+## 📚 Currently Learning
+
 - Data Structures & Algorithms
 - Full-stack application development
 - Machine Learning and Generative AI
-- Software engineering practices, testing, and deployment
+- Testing, debugging, Git workflows, and deployment
 
-## 🤝 Connect
-- [LinkedIn](https://linkedin.com/in/shravya-b-945a54281)
-- [GitHub](https://github.com/shravyab06-27)
+## 📫 Connect with me
 
-⭐ Thanks for visiting!
+- **LinkedIn:** [linkedin.com/in/shravya-b-945a54281](https://linkedin.com/in/shravya-b-945a54281)
+- **GitHub:** [github.com/shravyab06-27](https://github.com/shravyab06-27)
+- **Portfolio:** [View my portfolio](https://tranquil-chimera-3d5285.netlify.app/)
+
+---
+
+<div align="center">
+
+*Thanks for visiting my GitHub profile! ⭐*
+
+</div>
