@@ -20,15 +20,22 @@ I build software projects across web development, AI/ML, and embedded systems. I
 
 ## 🚀 Featured Projects
 
-| Project | What it explores | Documentation |
-|---|---|---|
-| **NeuroGrip-50** | EEG-inspired prosthetic-arm software prototype; current demo uses simulated EEG input | [Project docs](./projects/neuromotion/README.md) · [Live demo](https://tranquil-chimera-3d5285.netlify.app/) |
-| **PharmaGuard** | Educational Python / FastAPI concept for working with VCF genetic-variant data; public repo currently contains documentation only | [Read docs](./projects/pharmaguard/README.md) · [Public repository](https://github.com/shravyab06-27/pharmaguard-ai) |
-| **EduHealth** | Healthcare information, education and accessibility-focused platform developed with OnSpace AI assistance | [Project docs](./projects/eduhealth/README.md) |
-| **AI-Based Arduino Robot** | Tutorial-guided Python + Arduino talking-robot learning project with speech interaction and servo-driven gestures | [Read docs](./projects/arduino-robot/README.md) · [Original tutorial](https://youtu.be/x0oUZ4HS7lg?si=Pil_CsW5gRa2hHdz) |
-| **AR 3D Dragon Game** | Tutorial-based Unity + AR Foundation augmented-reality learning project | [Read docs](./projects/ar-dragon-game/README.md) · [Original tutorial](https://youtu.be/GfS72wqKQ_g?si=lukOO3Kw3hKLDQOR) |
-| **AgroCulture – Agriculture Farm Management System** | Tutorial-based PHP/MySQL agriculture and farm-management learning project | [Read docs](./projects/agriculture-web-app/README.md) · [Original tutorial](https://youtu.be/MK5R0yxUa-c?si=LKHQyTPm1SLdUbyH) |
-| **Logic Looper** | React/Vite daily logic-puzzle project; source availability is still being checked | [Read docs](./projects/logic-looper/README.md) |
+<div align="center">
+  <a href="./projects/neuromotion/README.md"><img src="https://img.shields.io/badge/NeuroGrip--50-Explore%20Project-6C63FF?style=for-the-badge&logo=github&logoColor=white" alt="NeuroGrip-50 project" /></a>
+  <a href="./projects/pharmaguard/README.md"><img src="https://img.shields.io/badge/PharmaGuard-Explore%20Project-0A9396?style=for-the-badge&logo=github&logoColor=white" alt="PharmaGuard project" /></a>
+  <a href="./projects/eduhealth/README.md"><img src="https://img.shields.io/badge/EduHealth-Explore%20Project-457B9D?style=for-the-badge&logo=github&logoColor=white" alt="EduHealth project" /></a>
+</div>
+
+| Project | Highlights | Technologies / focus | Project page |
+|---|---|---|---|
+| 🧠 **NeuroGrip-50** | Interactive prosthetic-arm software prototype; current demo uses simulated EEG input | React · TypeScript · MediaPipe · Three.js | [Explore →](./projects/neuromotion/README.md) · [Live demo](https://tranquil-chimera-3d5285.netlify.app/) |
+| 🧬 **PharmaGuard** | Educational VCF parsing and pharmacogenomics exploration; source is maintained separately in a private repository | React · TypeScript · VCF · Supabase | [Explore →](./projects/pharmaguard/README.md) |
+| 🩺 **EduHealth** | Combined healthcare-information and education platform, developed with OnSpace AI assistance | React · TypeScript · Vite · Supabase | [Explore →](./projects/eduhealth/README.md) |
+| 🤖 **AI-Based Arduino Robot** | Tutorial-guided talking-robot learning build with speech interaction and servo-driven gestures | Python · Arduino · Servo · Speech | [Explore →](./projects/arduino-robot/README.md) · [Tutorial](https://youtu.be/x0oUZ4HS7lg?si=Pil_CsW5gRa2hHdz) |
+| 🐉 **AR 3D Dragon Game** | Tutorial-based augmented-reality learning project with image tracking and a 3D dragon prefab | Unity · AR Foundation · C# | [Explore →](./projects/ar-dragon-game/README.md) · [Tutorial](https://youtu.be/GfS72wqKQ_g?si=lukOO3Kw3hKLDQOR) |
+| 🌾 **AgroCulture** | Tutorial-guided agriculture and farm-management web application | PHP · MySQL · HTML · CSS · JavaScript | [Explore →](./projects/agriculture-web-app/README.md) · [Tutorial](https://youtu.be/MK5R0yxUa-c?si=LKHQyTPm1SLdUbyH) |
+| 🧩 **Logic Looper** | Daily logic-puzzle game concept; source and live functionality still being verified | React · Vite · TypeScript | [Explore →](./projects/logic-looper/README.md) |
+
 
 > **Project transparency:** This profile distinguishes documented project work from source code that is publicly available. The public PharmaGuard repository currently contains documentation only. The NeuroGrip-50 demo uses simulated EEG, not physical EEG hardware; its related source repositories are private. The AI-Based Arduino Robot, AR Dragon Game, and AgroCulture entries credit their linked tutorials and are presented as tutorial-guided implementations, not wholly original code. For projects whose source is not yet in a public repository, the linked README is project documentation rather than a runnable source release.
 
