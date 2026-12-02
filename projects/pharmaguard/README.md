@@ -1,6 +1,23 @@
 # PharmaGuard — Pharmacogenomic Variant Analysis
 
+<p align="left">
+  <img src="https://img.shields.io/badge/Project-Portfolio%20Case%20Study-2563EB?style=flat-square" alt="Portfolio case study" />
+  <img src="https://img.shields.io/badge/Documentation-Available-2EA44F?style=flat-square" alt="Documentation available" />
+</p>
+
+
 **Status:** Completed educational prototype (as reported by the developer). Frontend and Supabase Edge Function source have been located.
+
+## Project snapshot
+
+| Item | Details |
+|---|---|
+| Problem area | Exploring pharmacogenomic variant data |
+| Input | VCF files (up to 5 MB in the inspected upload component) |
+| Workflow | Parse supported gene annotations → select drug → educational summary |
+| Frontend | React · TypeScript · Vite |
+| Backend | Supabase Edge Function (Deno) |
+| Source | [Application repository](https://github.com/shravyab06-27/onspace-9bfqqv-13769) (private) |
 
 ## Overview
 PharmaGuard is a web application prototype for exploring pharmacogenomic variant annotations from VCF files and displaying an AI-generated educational summary for a selected drug.
