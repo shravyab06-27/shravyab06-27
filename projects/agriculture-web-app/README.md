@@ -1,7 +1,23 @@
 # AgroCulture – Agriculture Farm Management System
 
+<p align="left">
+  <img src="https://img.shields.io/badge/Project-Portfolio%20Case%20Study-2563EB?style=flat-square" alt="Portfolio case study" />
+  <img src="https://img.shields.io/badge/Attribution-Documented-2EA44F?style=flat-square" alt="Attribution documented" />
+</p>
+
+
 **Project type:** Tutorial-based academic web development project  
 **Status:** Implemented by following the linked tutorial. The original tutorial and source author are credited below; this portfolio entry does not claim the original design or code as wholly original.
+
+## Project snapshot
+
+| Item | Details |
+|---|---|
+| Project area | Agriculture and farm management |
+| Stack described by reference | PHP · MySQL · HTML · CSS · JavaScript · Bootstrap |
+| Local environment described | XAMPP |
+| Learning reference | [AgroCulture tutorial](https://youtu.be/MK5R0yxUa-c?si=LKHQyTPm1SLdUbyH) |
+| Portfolio evidence | Student's original source, screenshots and verified run steps still to be added |
 
 ## Overview
 
