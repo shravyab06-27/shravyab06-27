@@ -1,9 +1,25 @@
 # AR 3D Dragon Game
 
+<p align="left">
+  <img src="https://img.shields.io/badge/Project-Portfolio%20Case%20Study-2563EB?style=flat-square" alt="Portfolio case study" />
+  <img src="https://img.shields.io/badge/Attribution-Documented-2EA44F?style=flat-square" alt="Attribution documented" />
+</p>
+
+
 **Project type:** Guided learning / tutorial-based implementation  
 **Platform:** Unity  
 **AR framework:** AR Foundation  
 **Status:** Developed by following the reference tutorial; the student's Unity project folder, build, and screenshots still need to be added before this repository can independently demonstrate the implementation.
+
+## Project snapshot
+
+| Item | Details |
+|---|---|
+| Project area | Mobile augmented reality |
+| Engine | Unity |
+| AR framework | AR Foundation |
+| Learning reference | [Immersive Insiders tutorial](https://youtu.be/GfS72wqKQ_g?si=lukOO3Kw3hKLDQOR) |
+| Portfolio evidence | Unity project folder, build and original screenshots still to be added |
 
 ## Overview
 
