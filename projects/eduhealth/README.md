@@ -1,7 +1,23 @@
 # EduHealth — Healthcare, Education & Accessibility Platform
 
+<p align="left">
+  <img src="https://img.shields.io/badge/Project-Portfolio%20Case%20Study-2563EB?style=flat-square" alt="Portfolio case study" />
+  <img src="https://img.shields.io/badge/Documentation-Available-2EA44F?style=flat-square" alt="Documentation available" />
+</p>
+
+
 **Status:** Project reported completed by the developer; source code is available in the private application repository.  
 **Development approach:** AI-assisted development using OnSpace AI.
+
+## Project snapshot
+
+| Item | Details |
+|---|---|
+| Problem area | Bringing healthcare information and learning resources together |
+| Approach | Single web-platform concept with informational pages |
+| Development | AI-assisted with OnSpace AI |
+| Frontend | React 18 · TypeScript · Vite · Tailwind CSS |
+| Source | [EduHealth application repository](https://github.com/shravyab06-27/app-7ud51k37o4jl) (private) |
 
 ## Overview
 
