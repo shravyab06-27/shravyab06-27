@@ -99,6 +99,42 @@ A React/Vite puzzle-game project focused on short daily problem-solving sessions
 
 - [Project case study](./projects/logic-looper/README.md)
 
+### 📝 ContentFlow — Content Management & Publishing
+
+A React and TypeScript application with dashboard, post editing, category management, media-library interface, and public blog views.
+
+**Focus:** React · TypeScript · Vite · Supabase
+
+- [Project case study](./projects/contentflow/README.md)
+- [Source repository](https://github.com/shravyab06-27/ContentFlow) *(private)*
+
+### 📰 CMS Platform — Content Creation & Publishing
+
+A Next.js application with a block-based editor, draft/publish workflow, categories, media library, and SEO-oriented content pages.
+
+**Focus:** Next.js · React · TypeScript · Supabase
+
+- [Project case study](./projects/cms-platform/README.md)
+- [Source repository](https://github.com/shravyab06-27/project1) *(private)*
+
+### 🤝 OpenEnv Triage — AI Customer-Support Task Environment
+
+An interactive task environment for exploring ticket classification, department routing, action selection, and response evaluation.
+
+**Focus:** React · TypeScript · Vite · task environments
+
+- [Project case study](./projects/openenv-triage/README.md)
+- [Source repository](https://github.com/shravyab06-27/OpenEnvTriage) *(private)*
+
+### 📱 NeuroArm — Mobile Prosthetic-Arm Prototype
+
+A React Native and Expo companion prototype that maps simulated EEG-like signals to virtual gesture controls and an animated prosthetic-arm view.
+
+**Focus:** React Native · Expo · TypeScript
+
+- [Project case study](./projects/neuroarm/README.md)
+- [Source repository](https://github.com/shravyab06-27/NeuroArm) *(private)*
+
 ## 📌 More about my work
 
 I also have additional repositories covering machine learning, web applications, and software experiments. I am reviewing these individually before featuring them, so that each public project has a clear description, accurate technology list, setup steps, and appropriate source attribution.
